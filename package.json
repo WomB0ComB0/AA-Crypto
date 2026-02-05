@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "ethers": "^5.7.2",
+    "ethers": "^5.8.0",
     "firebase": "^9.15.0",
     "topbar": "^1.0.1"
   },
